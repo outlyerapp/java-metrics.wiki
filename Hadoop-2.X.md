@@ -47,13 +47,13 @@ Same as Data Node except use this block of text:
 
 ### Everything on a single node
 
-+### JMX settings
-+export JMX_OPTS=" -Dcom.sun.management.jmxremote.authenticate=false \
-+    -Dcom.sun.management.jmxremote.ssl=false \
-+    -Dcom.sun.management.jmxremote.port"
-+export HADOOP_NAMENODE_OPTS="$JMX_OPTS=8006 $HADOOP_NAMENODE_OPTS"
-+export HADOOP_SECONDARYNAMENODE_OPTS="$HADOOP_SECONDARYNAMENODE_OPTS"
-+export HADOOP_DATANODE_OPTS="$JMX_OPTS=8007 $HADOOP_DATANODE_OPTS"
-+export HADOOP_BALANCER_OPTS="$HADOOP_BALANCER_OPTS"
-+export HADOOP_JOBTRACKER_OPTS="$JMX_OPTS=8008 $HADOOP_JOBTRACKER_OPTS"
-+export HADOOP_TASKTRACKER_OPTS="$JMX_OPTS=8009 $HADOOP_TASKTRACKER_OPTS"
+    ### JMX settings
+    export JMX_OPTS=" -Dcom.sun.management.jmxremote.authenticate=false \
+        -Dcom.sun.management.jmxremote.ssl=false \
+        -Dcom.sun.management.jmxremote.port"
+    export HADOOP_NAMENODE_OPTS="$JMX_OPTS=8006 $HADOOP_NAMENODE_OPTS"
+    export HADOOP_SECONDARYNAMENODE_OPTS="$HADOOP_SECONDARYNAMENODE_OPTS"
+    export HADOOP_DATANODE_OPTS="$JMX_OPTS=8007 $HADOOP_DATANODE_OPTS"
+    export HADOOP_BALANCER_OPTS="$HADOOP_BALANCER_OPTS"
+    export HADOOP_JOBTRACKER_OPTS="$JMX_OPTS=8008 $HADOOP_JOBTRACKER_OPTS"
+    export HADOOP_TASKTRACKER_OPTS="$JMX_OPTS=8009 $HADOOP_TASKTRACKER_OPTS"
