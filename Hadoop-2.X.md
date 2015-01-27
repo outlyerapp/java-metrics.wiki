@@ -24,3 +24,13 @@ Same as Data Node except use this block of text:
         -Dcom.sun.management.jmxremote.ssl=false \
         -Dcom.sun.management.jmxremote.port"
     export HADOOP_NAMENODE_OPTS="$JMX_OPTS=8006 $HADOOP_NAMENODE_OPTS"
+
+### Job Tracker JMX Configuration
+
+Same as Data Node except use this block of text:
+
+    ### JMX settings
+    export JMX_OPTS=" -Dcom.sun.management.jmxremote.authenticate=false \
+        -Dcom.sun.management.jmxremote.ssl=false \
+        -Dcom.sun.management.jmxremote.port"
+    export HADOOP_JOBTRACKER_OPTS="$JMX_OPTS=8007 $HADOOP_JOBTRACKER_OPTS"
