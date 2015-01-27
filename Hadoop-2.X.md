@@ -1,3 +1,5 @@
+The below instructions assume you have the services split out across multiple hosts. You may need to change the ports if you have more than one service on a host (and update the jmxtrans json file to match).
+
 ### Data Node JMX Configuration
 
 Edit /etc/hadoop/conf/hadoop-env.sh and find the following lines:
@@ -12,3 +14,13 @@ Add the following block of text directly below:
         -Dcom.sun.management.jmxremote.ssl=false \
         -Dcom.sun.management.jmxremote.port"
     export HADOOP_DATANODE_OPTS="$JMX_OPTS=8006 $HADOOP_DATANODE_OPTS"
+
+### Name Node JMX Configuration
+
+Same as Data Node except use this block of text:
+
+    ### JMX settings
+    export JMX_OPTS=" -Dcom.sun.management.jmxremote.authenticate=false \
+        -Dcom.sun.management.jmxremote.ssl=false \
+        -Dcom.sun.management.jmxremote.port"
+    export HADOOP_NAMENODE_OPTS="$JMX_OPTS=8006 $HADOOP_NAMENODE_OPTS"
