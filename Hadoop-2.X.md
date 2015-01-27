@@ -1,4 +1,4 @@
-# Data Node JMX Configuration
+### Data Node JMX Configuration
 
 Edit /etc/hadoop/conf/hadoop-env.sh and find the following lines:
 
